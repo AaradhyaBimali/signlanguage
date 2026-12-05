@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.DS_Store
+
+# Large generated artefacts
+code/model.json
+code/model.h5
+code/logs/
+code/image/
